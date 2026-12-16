@@ -17,9 +17,11 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 ---
 
 ## 💻 Program
+<img width="832" height="790" alt="image" src="https://github.com/user-attachments/assets/14def780-fab5-4875-acb5-cb45d8b2d71a" />
 
-Add code here
 
 ## Output
+<img width="480" height="462" alt="image" src="https://github.com/user-attachments/assets/6e2e8c44-c8b2-44d6-8d80-1014dae896dd" />
 
 ## Result
+The program imports pandas, creates two DataFrames (student_data1 and student_data2) with matching column structures, concatenates them along rows using pd.concat([student_data1, student_data2], axis=0), and displays the combined DataFrame.
