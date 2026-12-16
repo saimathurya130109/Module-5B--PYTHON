@@ -11,35 +11,9 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 5. **Display Result**: Print the updated array with the replaced column.
 
 ## 🧾 Program
-import numpy as np
-rows = int(input("Enter number of rows: "))
-cols = int(input("Enter number of columns: "))
+<img width="675" height="822" alt="image" src="https://github.com/user-attachments/assets/85398d4c-0a14-424b-aac6-18ef0c33b122" />
+<img width="632" height="397" alt="image" src="https://github.com/user-attachments/assets/dfce8df1-2e29-4d60-a511-08a451d0c71e" />
 
-while cols < 2:
-    print("Please enter at least 2 columns so the second column exists:")
-    cols = int(input("Enter number of columns: "))
-
-elements = []
-print(f"Enter {rows * cols} elements row by row:")
-for _ in range(rows):
-    row = list(map(int, input().split()))
-    while len(row) != cols:
-        print(f"Please enter exactly {cols} integers:")
-        row = list(map(int, input().split()))
-    elements.append(row)
-
-arr = np.array(elements)
-print(f"Enter {rows} elements for the new column (space-separated):")
-new_col = list(map(int, input().split()))
-while len(new_col) != rows:
-    print(f"Please enter exactly {rows} integers:")
-    new_col = list(map(int, input().split()))
-deleted_arr = np.delete(arr, 1, axis=1)
-updated_arr = np.insert(deleted_arr, 1, new_col, axis=1
-print("\nOriginal 2D Array:")
-print(arr)
-print("\nUpdated 2D Array (second column replaced):")
-print(updated_arr)
 
 ## Output
 <img width="600" height="605" alt="image" src="https://github.com/user-attachments/assets/4c477579-3a1b-4ae2-b25a-44218c61222a" />
